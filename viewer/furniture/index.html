@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#292622">
+<title>F5 家具改版 · 360° 实物参考</title>
+<link rel="stylesheet" href="vendor/pannellum.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/pannellum.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<main id="stage" aria-label="客餐厅 360° 全景"></main>
+<header>
+  <div class="topline"><h1>F5 家具改版 · 360°</h1><button id="orientation" aria-pressed="false" hidden>陀螺仪</button><a href="../">查看原版全屋</a></div>
+  <nav id="styles" aria-label="搭配"></nav>
+</header>
+<p id="status" role="status"></p>
+<footer>
+  <nav id="rooms" aria-label="房间"></nav>
+  <nav id="products" aria-label="家具实物图"></nav>
+</footer>
+<dialog id="product-dialog" aria-labelledby="product-name">
+  <form method="dialog"><button aria-label="关闭实物图">×</button></form>
+  <img id="product-photo" alt="" width="1050" height="740">
+  <section><h2 id="product-name"></h2><p id="product-brand"></p><p>品牌官方产品图，供选款参考。全景中的家具是按 F5 户型设计的空间模拟。</p><a id="product-link" target="_blank" rel="noopener noreferrer">打开品牌产品页 ↗</a></section>
+</dialog>
+</body>
+</html>
